@@ -1,3 +1,35 @@
 [gd_scene format=3 uid="uid://jtxq5ribap12"]
 
-[node name="Part_B" type="Node3D" unique_id=970916361]
+[sub_resource type="BoxMesh" id="BoxMesh_w3am7"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_dhk28"]
+size = Vector3(0.9916992, 1, 1.8237305)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_v67jn"]
+height = 0.63720703
+
+[node name="Car" type="Node3D" unique_id=970916361]
+
+[node name="Car_Body" type="MeshInstance3D" parent="." unique_id=1287425304]
+transform = Transform3D(2.980166, 0, 0, 0, 1, 0, 0, 0, 3.9348817, -0.49888062, 0.8882642, 0)
+mesh = SubResource("BoxMesh_w3am7")
+
+[node name="Car_Cabin" type="MeshInstance3D" parent="." unique_id=432404775]
+transform = Transform3D(3.0015929, 0, 0, 0, 1, 0, 0, 0, 1, -0.49493307, 1.8757946, 0.005318165)
+mesh = SubResource("BoxMesh_dhk28")
+
+[node name="Front_Left_Wheel" type="MeshInstance3D" parent="." unique_id=1138661957]
+transform = Transform3D(-3.265502e-08, 1, 0, -0.74705976, -4.371139e-08, 0, 0, 0, 0.7062071, 1.1435056, 0.8061609, 1.4206733)
+mesh = SubResource("CylinderMesh_v67jn")
+
+[node name="Front_Right_Wheel" type="MeshInstance3D" parent="." unique_id=184522710]
+transform = Transform3D(-3.265502e-08, 1, 0, -0.74705976, -4.371139e-08, 0, 0, 0, 0.7062071, -2.2334974, 0.8061609, 1.4206733)
+mesh = SubResource("CylinderMesh_v67jn")
+
+[node name="Back_Left_Wheel" type="MeshInstance3D" parent="." unique_id=965684465]
+transform = Transform3D(-3.265502e-08, 1, 0, -0.74705976, -4.371139e-08, 0, 0, 0, 0.7062071, 1.1435056, 0.8061609, -1.5459199)
+mesh = SubResource("CylinderMesh_v67jn")
+
+[node name="Back_Right_Wheel" type="MeshInstance3D" parent="." unique_id=583339037]
+transform = Transform3D(-3.265502e-08, 1, 0, -0.74705976, -4.371139e-08, 0, 0, 0, 0.7062071, -2.1855683, 0.8061609, -1.5459199)
+mesh = SubResource("CylinderMesh_v67jn")

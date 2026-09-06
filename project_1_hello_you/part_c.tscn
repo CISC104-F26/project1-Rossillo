@@ -1,5 +1,8 @@
 [gd_scene format=3 uid="uid://c2lgg2dly1ay"]
 
+[ext_resource type="Texture2D" uid="uid://be47nsvg0v2i1" path="res://icon.svg" id="1_3seef"]
+[ext_resource type="Texture2D" uid="uid://c3vdwvqlhwfci" path="res://A_Very_Cursed_Image.png" id="2_tlj50"]
+
 [node name="Part_C" type="Control" unique_id=1842323565]
 layout_mode = 3
 anchors_preset = 15
@@ -8,13 +11,31 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1083034028]
+[node name="Label" type="Label" parent="." unique_id=1152117712]
 layout_mode = 0
-offset_right = 1159.0
-offset_bottom = 650.0
-theme_override_font_sizes/normal_font_size = 20
-text = "Add more labels, images, and other Control nodes to this scene to build your personal poster for Part C.
+offset_left = 212.0
+offset_top = 1.0
+offset_right = 456.0
+offset_bottom = 56.0
+theme_override_font_sizes/font_size = 40
+text = "John Rossillo"
 
-Remember that you may need to scroll down to \"Theme Overrides > Font Sizes\" in the Inspector 
-to make your labels big enough to read. (This is font size 20px, for reference)."
-vertical_alignment = 1
+[node name="RichTextLabel" type="RichTextLabel" parent="Label" unique_id=2059601079]
+layout_mode = 0
+offset_left = -45.0
+offset_top = 68.0
+offset_right = 455.0
+offset_bottom = 168.0
+theme_override_font_sizes/normal_font_size = 20
+text = "Fun Fact: I spend way to much time playing Map games by Paradox Interactive.
+
+"
+fit_content = true
+
+[node name="Icon" type="Sprite2D" parent="Label" unique_id=685922731]
+position = Vector2(-123, 75)
+texture = ExtResource("1_3seef")
+
+[node name="AVeryCursedImage" type="Sprite2D" parent="Label" unique_id=773042287]
+position = Vector2(139, 363)
+texture = ExtResource("2_tlj50")
